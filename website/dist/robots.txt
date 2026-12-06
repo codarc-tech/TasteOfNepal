@@ -1,0 +1,3 @@
+# DRAFT BUILD - placeholders are still unfilled. Search engines are told to stay away.
+User-agent: *
+Disallow: /

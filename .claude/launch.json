@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "taste-of-nepal-dist",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["website/serve.js"],
+      "port": 4000
+    }
+  ]
+}

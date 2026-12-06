@@ -1,0 +1,29 @@
+DRAFT BUILD - DO NOT DELIVER
+
+24 placeholder(s) in site.config.json are still unfilled.
+Fill them (see PLACEHOLDERS.md), run  node build.js  again and this file disappears.
+
+- site.url: final website address, e.g. https://www.yourdomain.com  (no slash at the end). The domain is not final yet - ask the founder.
+- contact.phone: main phone number for calls, e.g. 9800000000 or 061-000000
+- contact.whatsapp: WhatsApp number with country code, digits only, e.g. 9779800000000
+- contact.email: business email address
+- contact.address.street.en: tole / street / landmark of the shop or office, in English
+- contact.address.street.ne: दुकान वा कार्यालयको टोल / बाटो / चिनारी स्थान, नेपालीमा
+- contact.hours.en: opening hours, e.g. Sun-Fri 9:00 am - 6:00 pm
+- contact.hours.ne: खुल्ने समय, जस्तै आइत-शुक्र बिहान ९:०० - साँझ ६:००
+- contact.map.embedUrl: Google Maps embed link. In Google Maps: find the exact place > Share > Embed a map > copy HTML. You may paste the whole <iframe ...> code here - the build extracts the link. Until then a general Pokhara-13 map is shown.
+- contact.map.directionsUrl: optional - Google Maps 'Share' link of the exact place. If left, directions are built from the verified address above.
+- contact.social.facebook: Facebook page link, or leave out
+- contact.social.instagram: Instagram page link, or leave out
+- contact.social.tiktok: TikTok page link, or leave out
+- contact.social.youtube: YouTube channel link, or leave out
+- about.ownerStory.text.en: OWNER'S OWN STORY in English - how the company started, why, who it serves. 2-4 short paragraphs. Separate paragraphs with a blank line (\n\n). Do not invent: only what the owner tells you.
+- about.ownerStory.text.ne: मालिकको आफ्नै कथा नेपालीमा - कम्पनी कसरी सुरु भयो, किन, कसको लागि। २-४ छोटा अनुच्छेद। अनुच्छेद छुट्याउन खाली लाइन (\n\n) प्रयोग गर्नुहोस्। आफैँ नबनाउनुहोस्: मालिकले भनेको मात्र।
+- products[0].packSize: pack size of Protein Laddu, e.g. 250 g / 21 pieces
+- products[0].price: price of Protein Laddu, e.g. Rs 250
+- products[1].packSize: pack size of Dried Neuro, e.g. 100 g
+- products[1].price: price of Dried Neuro, e.g. Rs 200
+- products[2].packSize: pack size of Potato Chips, e.g. 50 g
+- products[2].price: price of Potato Chips, e.g. Rs 50
+- wholesale.terms.text.en: minimum order, delivery areas, payment terms - only if the owner wants them shown. If not, set both en and ne to an empty string "".
+- wholesale.terms.text.ne: न्यूनतम अर्डर, डेलिभरी क्षेत्र, भुक्तानी सर्त - मालिकले देखाउन चाहेमा मात्र। नचाहेमा en र ne दुवैलाई खाली "" राख्नुहोस्।

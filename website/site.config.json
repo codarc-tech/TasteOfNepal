@@ -1,0 +1,533 @@
+{
+  "_HOW_TO_READ_THIS_FILE": [
+    "ALL website content lives in this one file. English = \"en\", Nepali = \"ne\", side by side.",
+    "After editing, run:  node build.js   (it checks everything and writes the finished site to the dist/ folder).",
+    "Anything that is still unknown is written as  [[PLACEHOLDER: what is needed]].  Replace the WHOLE text including the [[ ]].",
+    "The build lists every placeholder that is left and warns 'Do NOT deliver while placeholders remain'.",
+    "Keys that start with an underscore (like this one) are notes for humans and are ignored by the build.",
+    "Website by CODARC - https://codarc.com.np"
+  ],
+
+  "site": {
+    "url": "[[PLACEHOLDER: final website address, e.g. https://www.yourdomain.com  (no slash at the end). The domain is not final yet - ask the founder.]]",
+    "_url_note": "Used for canonical links, sitemap.xml, social-share images and Google data. Until it is filled, the draft build is marked noindex.",
+    "basePath": "",
+    "_basePath_note": "Only change this if the site lives in a sub-folder of the domain (e.g. GitHub Pages project site: /repo-name). Normally leave empty. It only affects 404.html.",
+
+    "legalName": {
+      "en": "Taste Of Nepal Agro Foods And Packing Pvt. Ltd.",
+      "ne": "टेस्ट अफ नेपाल एग्रो फुड्स एण्ड प्याकेजिङ्ग प्रा.लि."
+    },
+    "brandName": { "en": "Taste Of Nepal", "ne": "टेस्ट अफ नेपाल" },
+    "brandSub": { "en": "Agro Foods & Packing Pvt. Ltd.", "ne": "एग्रो फुड्स एण्ड प्याकेजिङ्ग प्रा.लि." },
+
+    "tagline": {
+      "en": "The taste of Nepal, packed with care",
+      "ne": "नेपालको स्वाद, जतनले प्याक गरिएको"
+    },
+    "_tagline_OPTIONS": [
+      "1) (ACTIVE) The taste of Nepal, packed with care  /  नेपालको स्वाद, जतनले प्याक गरिएको   - safe: says only what the photos show (own-label packing).",
+      "2) Nepal's taste, trusted quality  /  नेपालको स्वाद, गुणस्तरको विश्वास   - the company's own slogan from its banner and poster. Use it if the owner wants their own words.",
+      "3) From Nepal's farms to your table  /  नेपालका खेतबाट तपाईंको टेबलसम्म   - NOT used yet: it claims farm sourcing, which nothing in the photos or documents proves. Use only after the owner confirms where the produce comes from."
+    ],
+
+    "metaDescriptionShort": {
+      "en": "Nepali food products made and packed in Pokhara, Kaski.",
+      "ne": "पोखरा, कास्कीमा तयार र प्याक गरिएका नेपाली खाद्य उत्पादन।"
+    },
+
+    "logo": {
+      "alt": {
+        "en": "Taste Of Nepal Agro Foods And Packing Pvt. Ltd. round seal with a mountain and a plant growing from two hands",
+        "ne": "टेस्ट अफ नेपाल एग्रो फुड्स एण्ड प्याकेजिङ्ग प्रा.लि. को गोलो छाप: हिमाल र दुई हातमा उम्रिएको बिरुवा"
+      }
+    },
+
+    "registrationLine": {
+      "en": "Registered under the Companies Act 2063",
+      "ne": "कम्पनी ऐन, २०६३ अन्तर्गत दर्ता"
+    },
+
+    "certifications": [],
+    "_certifications_note": "Leave EMPTY unless the owner shows a real certificate (e.g. DFTQC, ISO, organic). Format: [ { \"en\": \"Name of certificate\", \"ne\": \"प्रमाणपत्रको नाम\" } ]. They then appear on the About page. Never add one that has not been seen on paper."
+  },
+
+  "contact": {
+    "phone": "[[PLACEHOLDER: main phone number for calls, e.g. 9800000000 or 061-000000]]",
+    "whatsapp": "[[PLACEHOLDER: WhatsApp number with country code, digits only, e.g. 9779800000000]]",
+    "email": "[[PLACEHOLDER: business email address]]",
+    "_phone_note": "Do not guess numbers. A number printed on a product label in a photo is only a candidate - ask the owner first (see PLACEHOLDERS.md).",
+
+    "address": {
+      "registered": {
+        "en": "Pokhara Metropolitan City, Ward No. 13, Kaski, Nepal",
+        "ne": "पोखरा महानगरपालिका, वडा नं. १३, कास्की, नेपाल"
+      },
+      "short": { "en": "Pokhara-13, Kaski", "ne": "पोखरा-१३, कास्की" },
+      "street": {
+        "en": "[[PLACEHOLDER: tole / street / landmark of the shop or office, in English]]",
+        "ne": "[[PLACEHOLDER: दुकान वा कार्यालयको टोल / बाटो / चिनारी स्थान, नेपालीमा]]"
+      },
+      "mapQuery": "Pokhara Metropolitan City Ward 13, Kaski, Nepal",
+      "_mapQuery_note": "Verified place text used for the default map and the Directions button. Once the owner gives the exact shop location, paste it below."
+    },
+
+    "hours": {
+      "en": "[[PLACEHOLDER: opening hours, e.g. Sun-Fri 9:00 am - 6:00 pm]]",
+      "ne": "[[PLACEHOLDER: खुल्ने समय, जस्तै आइत-शुक्र बिहान ९:०० - साँझ ६:००]]"
+    },
+
+    "map": {
+      "embedUrl": "[[PLACEHOLDER: Google Maps embed link. In Google Maps: find the exact place > Share > Embed a map > copy HTML. You may paste the whole <iframe ...> code here - the build extracts the link. Until then a general Pokhara-13 map is shown.]]",
+      "directionsUrl": "[[PLACEHOLDER: optional - Google Maps 'Share' link of the exact place. If left, directions are built from the verified address above.]]"
+    },
+
+    "social": {
+      "facebook": "[[PLACEHOLDER: Facebook page link, or leave out]]",
+      "instagram": "[[PLACEHOLDER: Instagram page link, or leave out]]",
+      "tiktok": "[[PLACEHOLDER: TikTok page link, or leave out]]",
+      "youtube": "[[PLACEHOLDER: YouTube channel link, or leave out]]"
+    }
+  },
+
+  "ui": {
+    "skip": { "en": "Skip to main content", "ne": "मुख्य सामग्रीमा जानुहोस्" },
+    "menu": { "en": "Menu", "ne": "मेनु" },
+    "mainNav": { "en": "Main menu", "ne": "मुख्य मेनु" },
+    "nav": {
+      "home": { "en": "Home", "ne": "गृहपृष्ठ" },
+      "about": { "en": "About", "ne": "हाम्रो बारेमा" },
+      "products": { "en": "Products", "ne": "उत्पादनहरू" },
+      "gallery": { "en": "Gallery", "ne": "ग्यालरी" },
+      "wholesale": { "en": "Wholesale", "ne": "थोक तथा डिलर" },
+      "contact": { "en": "Contact", "ne": "सम्पर्क" }
+    },
+    "switchLabel": { "en": "नेपाली", "ne": "English" },
+    "switchTitle": { "en": "Read this page in Nepali", "ne": "Read this page in English" },
+    "whatsapp": { "en": "WhatsApp", "ne": "व्हाट्सएप" },
+    "chatWhatsApp": { "en": "Chat on WhatsApp", "ne": "व्हाट्सएपमा कुरा गर्नुहोस्" },
+    "call": { "en": "Call us", "ne": "फोन गर्नुहोस्" },
+    "callShort": { "en": "Call", "ne": "फोन" },
+    "directions": { "en": "Directions", "ne": "बाटो" },
+    "getDirections": { "en": "Get directions", "ne": "बाटो हेर्नुहोस्" },
+    "emailUs": { "en": "Email us", "ne": "इमेल पठाउनुहोस्" },
+    "askWhatsApp": { "en": "Ask on WhatsApp", "ne": "व्हाट्सएपमा सोध्नुहोस्" },
+    "contactForPrice": { "en": "Contact us for price", "ne": "मूल्यका लागि सम्पर्क गर्नुहोस्" },
+    "packSize": { "en": "Pack size", "ne": "प्याक साइज" },
+    "price": { "en": "Price", "ne": "मूल्य" },
+    "viewDetails": { "en": "View details", "ne": "विवरण हेर्नुहोस्" },
+    "all": { "en": "All", "ne": "सबै" },
+    "filterLabel": { "en": "Filter products by category", "ne": "वर्गअनुसार उत्पादन छान्नुहोस्" },
+    "showing": { "en": "Showing {n} product(s)", "ne": "{n} उत्पादन देखाइँदै" },
+    "close": { "en": "Close", "ne": "बन्द गर्नुहोस्" },
+    "prev": { "en": "Previous photo", "ne": "अघिल्लो फोटो" },
+    "next": { "en": "Next photo", "ne": "अर्को फोटो" },
+    "photoOf": { "en": "Photo {n} of {total}", "ne": "फोटो {n} / {total}" },
+    "openPhoto": { "en": "Open photo", "ne": "फोटो खोल्नुहोस्" },
+    "seeAllProducts": { "en": "See all products", "ne": "सबै उत्पादन हेर्नुहोस्" },
+    "viewProducts": { "en": "View our products", "ne": "हाम्रा उत्पादन हेर्नुहोस्" },
+    "readMore": { "en": "More about us", "ne": "हाम्रो बारेमा थप" },
+    "becomeDealer": { "en": "Become a dealer", "ne": "डिलर बन्नुहोस्" },
+    "seeGallery": { "en": "See the gallery", "ne": "ग्यालरी हेर्नुहोस्" },
+    "address": { "en": "Address", "ne": "ठेगाना" },
+    "phone": { "en": "Phone", "ne": "फोन" },
+    "email": { "en": "Email", "ne": "इमेल" },
+    "hours": { "en": "Opening hours", "ne": "खुल्ने समय" },
+    "hoursFallback": { "en": "Send us a message on WhatsApp - we will reply as soon as we can.", "ne": "व्हाट्सएपमा सन्देश पठाउनुहोस् - हामी सकेसम्म चाँडो जवाफ दिनेछौं।" },
+    "follow": { "en": "Follow us", "ne": "हामीलाई फलो गर्नुहोस्" },
+    "explore": { "en": "Explore", "ne": "पृष्ठहरू" },
+    "contactHeading": { "en": "Contact", "ne": "सम्पर्क" },
+    "websiteBy": { "en": "Website by CODARC", "ne": "वेबसाइट: CODARC" },
+    "rights": { "en": "All rights reserved.", "ne": "सर्वाधिकार सुरक्षित।" },
+    "registeredOffice": { "en": "Registered office", "ne": "दर्ता कार्यालय" },
+    "mapTitle": { "en": "Map of our location", "ne": "हाम्रो स्थानको नक्सा" },
+    "mapFallbackTitle": { "en": "The map needs an internet connection", "ne": "नक्साका लागि इन्टरनेट चाहिन्छ" },
+    "mapFallbackText": { "en": "You seem to be offline. Connect to the internet to see the map, or tap Get directions.", "ne": "तपाईं अफलाइन हुनुहुन्छ जस्तो छ। नक्सा हेर्न इन्टरनेटमा जोडिनुहोस्, वा 'बाटो हेर्नुहोस्' थिच्नुहोस्।" },
+    "openInMaps": { "en": "Open in Google Maps", "ne": "गुगल म्यापमा खोल्नुहोस्" },
+    "backHome": { "en": "Back to home page", "ne": "गृहपृष्ठमा फर्कनुहोस्" },
+    "alsoKnownAs": { "en": "Nepali name", "ne": "अंग्रेजी नाम" },
+    "waGeneral": {
+      "en": "Hello Taste Of Nepal, I saw your website and would like to know more.",
+      "ne": "नमस्ते टेस्ट अफ नेपाल, मैले तपाईंहरूको वेबसाइट हेरेँ र थप जानकारी लिन चाहन्छु।"
+    },
+    "waProduct": {
+      "en": "Hello Taste Of Nepal, I would like to ask about: {product}",
+      "ne": "नमस्ते टेस्ट अफ नेपाल, म यो उत्पादनबारे सोध्न चाहन्छु: {product}"
+    },
+    "waDealer": {
+      "en": "Hello Taste Of Nepal, I would like to become a dealer / wholesale partner.\nMy name:\nShop / business name:\nLocation:\nProducts I am interested in:\nApproximate quantity per month:",
+      "ne": "नमस्ते टेस्ट अफ नेपाल, म डिलर / थोक साझेदार बन्न चाहन्छु।\nमेरो नाम:\nपसल / व्यवसायको नाम:\nठाउँ:\nरुचि भएका उत्पादन:\nमहिनामा अनुमानित परिमाण:"
+    },
+    "emailDealerSubject": { "en": "Dealer / wholesale enquiry", "ne": "डिलर / थोक सम्बन्धी सोधपुछ" },
+    "emailDealerBody": {
+      "en": "Hello Taste Of Nepal,\n\nI would like to become a dealer / wholesale partner.\n\nMy name:\nPhone number:\nShop / business name:\nLocation (town, district):\nType of business:\nProducts I am interested in:\nApproximate quantity per month:\n\nThank you.",
+      "ne": "नमस्ते टेस्ट अफ नेपाल,\n\nम डिलर / थोक साझेदार बन्न चाहन्छु।\n\nमेरो नाम:\nफोन नम्बर:\nपसल / व्यवसायको नाम:\nठाउँ (शहर, जिल्ला):\nव्यवसायको किसिम:\nरुचि भएका उत्पादन:\nमहिनामा अनुमानित परिमाण:\n\nधन्यवाद।"
+    },
+    "emailGeneralSubject": { "en": "Enquiry from your website", "ne": "वेबसाइटबाट सोधपुछ" },
+    "emailGeneralBody": {
+      "en": "Hello Taste Of Nepal,\n\nI would like to know more about your products.\n\nThank you.",
+      "ne": "नमस्ते टेस्ट अफ नेपाल,\n\nम तपाईंहरूका उत्पादनबारे थप जान्न चाहन्छु।\n\nधन्यवाद।"
+    },
+    "notFoundTitle": { "en": "Page not found", "ne": "पृष्ठ फेला परेन" },
+    "notFoundText": { "en": "Sorry, we could not find that page. Try the home page or have a look at our products.", "ne": "माफ गर्नुहोस्, यो पृष्ठ फेला परेन। गृहपृष्ठ वा हाम्रा उत्पादन हेर्नुहोस्।" }
+  },
+
+  "seo": {
+    "home": {
+      "title": { "en": "Taste Of Nepal Agro Foods & Packing | Pokhara, Kaski", "ne": "टेस्ट अफ नेपाल एग्रो फुड्स एण्ड प्याकेजिङ्ग | पोखरा, कास्की" },
+      "description": {
+        "en": "Taste Of Nepal Agro Foods And Packing Pvt. Ltd., Pokhara, Kaski. Protein laddu, dried neuro and potato chips, packed under our own label. Dealers welcome.",
+        "ne": "टेस्ट अफ नेपाल एग्रो फुड्स एण्ड प्याकेजिङ्ग प्रा.लि., पोखरा, कास्की। प्रोटिन लड्डु, सुकाइएको निउरो र आलुको चिप्स, आफ्नै लेबलमा प्याक गरिएको। डिलरलाई स्वागत छ।"
+      }
+    },
+    "about": {
+      "title": { "en": "About us | Taste Of Nepal Agro Foods & Packing", "ne": "हाम्रो बारेमा | टेस्ट अफ नेपाल एग्रो फुड्स" },
+      "description": {
+        "en": "Who we are: a private limited company registered in Pokhara-13, Kaski, working to grade, brand and pack Nepali agro foods.",
+        "ne": "हामी को हौं: पोखरा-१३, कास्कीमा दर्ता भएको प्राइभेट लिमिटेड कम्पनी, जसले नेपाली कृषि खाद्यलाई ग्रेडिङ, ब्रान्डिङ र प्याकेजिङ गर्ने लक्ष्य राखेको छ।"
+      }
+    },
+    "products": {
+      "title": { "en": "Products | Taste Of Nepal Agro Foods & Packing", "ne": "उत्पादनहरू | टेस्ट अफ नेपाल एग्रो फुड्स" },
+      "description": {
+        "en": "Protein laddu, dried neuro (fiddlehead fern) and dry fry potato chips from Taste Of Nepal. Ask about prices on WhatsApp.",
+        "ne": "टेस्ट अफ नेपालका प्रोटिन लड्डु, सुकाइएको निउरो र ड्राई फ्राई आलु चिप्स। मूल्यबारे व्हाट्सएपमा सोध्नुहोस्।"
+      }
+    },
+    "gallery": {
+      "title": { "en": "Gallery | Taste Of Nepal Agro Foods & Packing", "ne": "ग्यालरी | टेस्ट अफ नेपाल एग्रो फुड्स" },
+      "description": {
+        "en": "Photos of our laddu, dried neuro, potato chips and packing.",
+        "ne": "हाम्रा लड्डु, सुकाइएको निउरो, आलुको चिप्स र प्याकिङका फोटोहरू।"
+      }
+    },
+    "wholesale": {
+      "title": { "en": "Dealer & Wholesale | Taste Of Nepal Agro Foods", "ne": "डिलर तथा थोक | टेस्ट अफ नेपाल एग्रो फुड्स" },
+      "description": {
+        "en": "Become a dealer, distributor or wholesale partner of Taste Of Nepal in Pokhara. Simple steps and what to send us.",
+        "ne": "पोखराको टेस्ट अफ नेपालको डिलर, वितरक वा थोक साझेदार बन्नुहोस्। सजिला चरण र हामीलाई के पठाउने।"
+      }
+    },
+    "contact": {
+      "title": { "en": "Contact | Taste Of Nepal Agro Foods & Packing", "ne": "सम्पर्क | टेस्ट अफ नेपाल एग्रो फुड्स" },
+      "description": {
+        "en": "Contact Taste Of Nepal Agro Foods And Packing Pvt. Ltd., Pokhara-13, Kaski. WhatsApp, phone, email, map and directions.",
+        "ne": "टेस्ट अफ नेपाल एग्रो फुड्स एण्ड प्याकेजिङ्ग प्रा.लि., पोखरा-१३, कास्कीसँग सम्पर्क गर्नुहोस्। व्हाट्सएप, फोन, इमेल, नक्सा र बाटो।"
+      }
+    }
+  },
+
+  "home": {
+    "hero": {
+      "eyebrow": { "en": "Pokhara · Kaski · Nepal", "ne": "पोखरा · कास्की · नेपाल" },
+      "lead": {
+        "en": "A Pokhara-based company that makes and packs Nepali food products - laddu, dried neuro, potato chips and more - in labelled packs.",
+        "ne": "पोखरामा रहेको कम्पनी, जसले लड्डु, सुकाइएको निउरो, आलुको चिप्स लगायतका नेपाली खाद्य उत्पादन तयार गरी लेबल भएको प्याकमा राख्छ।"
+      },
+      "image": {
+        "id": "protein-laddu-seeds",
+        "alt": {
+          "en": "Hand-rolled protein laddu with seeds and nuts on a steel plate",
+          "ne": "स्टिलको थालमा बीउ र सुकेमेवा भएको हातले बनाइएको प्रोटिन लड्डु"
+        }
+      }
+    },
+    "trust": [
+      {
+        "icon": "pin",
+        "title": { "en": "Based in Pokhara", "ne": "पोखरामा आधारित" },
+        "text": { "en": "Our registered office is in Pokhara Metropolitan City, Ward 13, Kaski.", "ne": "हाम्रो दर्ता कार्यालय पोखरा महानगरपालिका, वडा नं. १३, कास्कीमा छ।" }
+      },
+      {
+        "icon": "package",
+        "title": { "en": "Packed in Nepal", "ne": "नेपालमै प्याक गरिएको" },
+        "text": { "en": "Our pouches and jars carry our own Taste Of Nepal label.", "ne": "हाम्रा प्याक र जारमा टेस्ट अफ नेपालको आफ्नै लेबल हुन्छ।" }
+      },
+      {
+        "icon": "landmark",
+        "title": { "en": "A registered company", "ne": "दर्ता भएको कम्पनी" },
+        "text": { "en": "Registered under Nepal's Companies Act 2063 as a private limited company.", "ne": "कम्पनी ऐन, २०६३ अन्तर्गत प्राइभेट लिमिटेड कम्पनीका रूपमा दर्ता।" }
+      }
+    ],
+    "featured": {
+      "eyebrow": { "en": "Our products", "ne": "हाम्रा उत्पादन" },
+      "title": { "en": "Simple Nepali foods, packed with care", "ne": "सरल नेपाली खाना, जतनले प्याक गरिएको" },
+      "text": { "en": "Laddu, dried neuro and potato chips - a few of the foods we make and pack.", "ne": "लड्डु, सुकाइएको निउरो र आलुको चिप्स - हामीले तयार गरी प्याक गर्ने केही खानेकुरा।" }
+    },
+    "aboutTeaser": {
+      "eyebrow": { "en": "About us", "ne": "हाम्रो बारेमा" },
+      "title": { "en": "Nepali agro foods, properly packed", "ne": "नेपाली कृषि खाद्य, व्यवस्थित प्याकिङमा" },
+      "text": {
+        "en": "Taste Of Nepal Agro Foods And Packing Pvt. Ltd. is registered in Pokhara, Kaski. We aim to bring Nepal's agro produce - from dry fruits and vegetables to honey, dairy and pickles - to more homes, graded, branded and packed well.",
+        "ne": "टेस्ट अफ नेपाल एग्रो फुड्स एण्ड प्याकेजिङ्ग प्रा.लि. पोखरा, कास्कीमा दर्ता भएको कम्पनी हो। सुकेमेवा र तरकारीदेखि मह, दुग्ध पदार्थ र अचारसम्मका नेपाली कृषि उपज राम्ररी ग्रेडिङ, ब्रान्डिङ र प्याकेजिङ गरी धेरै घरसम्म पुर्‍याउने हाम्रो लक्ष्य हो।"
+      },
+      "image": {
+        "id": "laddu-ingredients",
+        "alt": {
+          "en": "Plates of nuts, dry fruits and grains laid out on a table for making laddu",
+          "ne": "लड्डु बनाउन टेबलमा थाल र कचौरामा राखिएका सुकेमेवा र अन्न"
+        }
+      }
+    },
+    "dealerCta": {
+      "title": { "en": "Want to stock Taste Of Nepal in your shop?", "ne": "तपाईंको पसलमा टेस्ट अफ नेपाल राख्न चाहनुहुन्छ?" },
+      "text": {
+        "en": "We welcome dealers, distributors and shops. Message us and we will talk about products, quantities and prices.",
+        "ne": "हामी डिलर, वितरक र पसललाई स्वागत गर्छौं। सन्देश पठाउनुहोस्, उत्पादन, परिमाण र मूल्यबारे कुरा गरौँला।"
+      }
+    },
+    "contactStrip": {
+      "title": { "en": "Talk to us", "ne": "हामीसँग कुरा गर्नुहोस्" },
+      "text": {
+        "en": "Questions about a product, an order or becoming a dealer? Send us a message.",
+        "ne": "उत्पादन, अर्डर वा डिलर बन्ने बारेमा प्रश्न छ? हामीलाई सन्देश पठाउनुहोस्।"
+      }
+    }
+  },
+
+  "about": {
+    "title": { "en": "About us", "ne": "हाम्रो बारेमा" },
+    "intro": {
+      "en": "A Pokhara company working to bring Nepali agro foods to your table.",
+      "ne": "नेपाली कृषि खाद्य तपाईंको टेबलसम्म पुर्‍याउन लागिपरेको पोखराको कम्पनी।"
+    },
+    "who": {
+      "title": { "en": "Who we are", "ne": "हामी को हौं" },
+      "paragraphs": [
+        {
+          "en": "Taste Of Nepal Agro Foods And Packing Pvt. Ltd. is a private limited company registered under the Companies Act 2063. Our registered office is in Pokhara Metropolitan City, Ward No. 13, Kaski.",
+          "ne": "टेस्ट अफ नेपाल एग्रो फुड्स एण्ड प्याकेजिङ्ग प्रा.लि. कम्पनी ऐन, २०६३ अन्तर्गत दर्ता भएको प्राइभेट लिमिटेड कम्पनी हो। हाम्रो दर्ता कार्यालय पोखरा महानगरपालिका, वडा नं. १३, कास्कीमा छ।"
+        },
+        {
+          "en": "We work with simple Nepali foods. Our current products include protein laddu, dried neuro and potato chips, packed under our own label.",
+          "ne": "हामी सरल नेपाली खानेकुरामा काम गर्छौं। हाम्रा हालका उत्पादनमा प्रोटिन लड्डु, सुकाइएको निउरो र आलुको चिप्स छन्, जुन हाम्रै लेबलमा प्याक गरिन्छ।"
+        },
+        {
+          "en": "Our wider aim is to grade, brand and pack Nepali agro produce properly, so that good local food reaches more homes.",
+          "ne": "हाम्रो फराकिलो लक्ष्य नेपाली कृषि उपजलाई राम्ररी ग्रेडिङ, ब्रान्डिङ र प्याकेजिङ गरी असल स्थानीय खाद्य धेरै घरसम्म पुर्‍याउनु हो।"
+        }
+      ],
+      "image": {
+        "id": "neuro-fresh",
+        "alt": {
+          "en": "Fresh neuro (fiddlehead fern) shoots cut and spread on a bamboo tray",
+          "ne": "बाँसको डालोमा काटेर फैलाइएको ताजा निउरो"
+        }
+      }
+    },
+    "vision": {
+      "title": { "en": "What we aim to do", "ne": "हाम्रा लक्ष्यहरू" },
+      "intro": {
+        "en": "These are the areas our company is set up to work in, as stated in our registration documents. Our current products are on the Products page.",
+        "ne": "हाम्रो कम्पनी दर्ता कागजातमा उल्लेख भएका काम गर्ने क्षेत्र यी हुन्। हालका उत्पादन 'उत्पादनहरू' पृष्ठमा हेर्न सकिन्छ।"
+      },
+      "items": [
+        { "icon": "leaf", "title": { "en": "Fruits, vegetables, dry fruits & seeds", "ne": "फलफूल, तरकारी, सुकेमेवा र बीउ" }, "text": { "en": "Producing and distributing fruits, vegetables, dry fruits and quality seeds.", "ne": "फलफूल, तरकारी, सुकेमेवा र गुणस्तरीय बीउको उत्पादन तथा वितरण।" } },
+        { "icon": "milk", "title": { "en": "Dairy products", "ne": "दुग्ध पदार्थ" }, "text": { "en": "Milk, curd, ghee, cheese and other dairy foods.", "ne": "दूध, दही, घिउ, चीज लगायतका दुग्ध पदार्थ।" } },
+        { "icon": "sprout", "title": { "en": "Nursery & fruit plants", "ne": "नर्सरी तथा फलफूलका बिरुवा" }, "text": { "en": "Raising nursery and fruit-plant saplings.", "ne": "नर्सरी र फलफूलका बिरुवा उत्पादन।" } },
+        { "icon": "fish", "title": { "en": "Fish & meat processing", "ne": "माछा तथा मासु प्रशोधन" }, "text": { "en": "Processing of fish and meat.", "ne": "माछा र मासुको प्रशोधन।" } },
+        { "icon": "honey", "title": { "en": "Honey & bee-keeping", "ne": "मह तथा मौरीपालन" }, "text": { "en": "Honey and bee-keeping.", "ne": "मह उत्पादन र मौरीपालन।" } },
+        { "icon": "jar", "title": { "en": "Pickles, chips & food processing", "ne": "अचार, चिप्स तथा खाद्य प्रशोधन" }, "text": { "en": "Making pickles, chips and other processed foods.", "ne": "अचार, चिप्स र अन्य प्रशोधित खाद्य पदार्थ बनाउने।" } },
+        { "icon": "snow", "title": { "en": "Cold storage", "ne": "शीत भण्डारण" }, "text": { "en": "Cold storage to keep produce fresh.", "ne": "उपजलाई ताजा राख्न शीत भण्डारण।" } },
+        { "icon": "store", "title": { "en": "Agro-mart", "ne": "एग्रो मार्ट" }, "text": { "en": "An agro-mart supplying food items.", "ne": "खाद्य सामग्री उपलब्ध गराउने एग्रो मार्ट।" } },
+        { "icon": "tag", "title": { "en": "Grading, branding & packaging", "ne": "ग्रेडिङ, ब्रान्डिङ तथा प्याकेजिङ" }, "text": { "en": "Grading, branding and packaging of Nepali agro products.", "ne": "नेपाली कृषि उत्पादनको ग्रेडिङ, ब्रान्डिङ र प्याकेजिङ।" } },
+        { "icon": "sun", "title": { "en": "Organic produce", "ne": "जैविक उपज" }, "text": { "en": "Working towards organic produce.", "ne": "जैविक उपजतर्फ काम गर्ने।" } },
+        { "icon": "book", "title": { "en": "Agri-training & fairs", "ne": "कृषि तालिम तथा मेला" }, "text": { "en": "Agriculture training and agri-fairs.", "ne": "कृषि तालिम र कृषि मेला सञ्चालन।" } },
+        { "icon": "globe", "title": { "en": "Agent, distributor, import & export", "ne": "एजेन्ट, वितरक, आयात तथा निर्यात" }, "text": { "en": "Acting as agent, distributor or dealer, and import and export.", "ne": "एजेन्ट, वितरक वा डिलरका रूपमा काम गर्ने, साथै आयात र निर्यात।" } }
+      ]
+    },
+    "ownerStory": {
+      "title": { "en": "Our story", "ne": "हाम्रो कथा" },
+      "text": {
+        "en": "[[PLACEHOLDER: OWNER'S OWN STORY in English - how the company started, why, who it serves. 2-4 short paragraphs. Separate paragraphs with a blank line (\\n\\n). Do not invent: only what the owner tells you.]]",
+        "ne": "[[PLACEHOLDER: मालिकको आफ्नै कथा नेपालीमा - कम्पनी कसरी सुरु भयो, किन, कसको लागि। २-४ छोटा अनुच्छेद। अनुच्छेद छुट्याउन खाली लाइन (\\n\\n) प्रयोग गर्नुहोस्। आफैँ नबनाउनुहोस्: मालिकले भनेको मात्र।]]"
+      }
+    }
+  },
+
+  "productsPage": {
+    "title": { "en": "Our products", "ne": "हाम्रा उत्पादनहरू" },
+    "intro": {
+      "en": "What we make and pack, in one place. Tap a product for details, or ask us on WhatsApp.",
+      "ne": "हामीले तयार गरी प्याक गर्ने उत्पादन एकै ठाउँमा। विवरणका लागि उत्पादन थिच्नुहोस्, वा व्हाट्सएपमा सोध्नुहोस्।"
+    },
+    "note": {
+      "en": "Looking for something else? Ask us - we are happy to talk.",
+      "ne": "अरू केही खोज्दै हुनुहुन्छ? हामीलाई सोध्नुहोस् - कुरा गर्न हामी तयार छौं।"
+    }
+  },
+
+  "categories": [
+    { "id": "laddu", "name": { "en": "Laddu", "ne": "लड्डु" } },
+    { "id": "dried", "name": { "en": "Dried vegetables", "ne": "सुकाइएका तरकारी" } },
+    { "id": "snacks", "name": { "en": "Chips & snacks", "ne": "चिप्स तथा स्न्याक्स" } }
+  ],
+
+  "products": [
+    {
+      "id": "protein-laddu",
+      "enabled": true,
+      "featured": true,
+      "category": "laddu",
+      "name": { "en": "Protein Laddu", "ne": "प्रोटिन लड्डु" },
+      "description": {
+        "en": "A laddu rolled by hand from nuts, dry fruits and seeds, packed in a pouch with our own label.",
+        "ne": "सुकेमेवा र बीउबाट हातले बनाइएको लड्डु, हाम्रै लेबल भएको प्याकमा।"
+      },
+      "packSize": "[[PLACEHOLDER: pack size of Protein Laddu, e.g. 250 g / 21 pieces]]",
+      "price": "[[PLACEHOLDER: price of Protein Laddu, e.g. Rs 250]]",
+      "images": [
+        { "id": "protein-laddu-seeds", "alt": { "en": "Close-up of protein laddu with seeds and nuts on a steel plate", "ne": "स्टिलको थालमा बीउ र सुकेमेवा भएको प्रोटिन लड्डुको नजिकबाट खिचेको फोटो" } },
+        { "id": "protein-laddu-trays", "alt": { "en": "Four steel plates of rolled protein laddu", "ne": "चारवटा स्टिलको थालमा राखिएका प्रोटिन लड्डु" } }
+      ]
+    },
+    {
+      "id": "dried-neuro",
+      "enabled": true,
+      "featured": true,
+      "category": "dried",
+      "name": { "en": "Dried Neuro", "ne": "सुकाइएको निउरो" },
+      "description": {
+        "en": "Neuro (fiddlehead fern), dried for cooking.",
+        "ne": "पकाउनका लागि सुकाइएको निउरो (फर्नको कलिलो पालुवा)।"
+      },
+      "packSize": "[[PLACEHOLDER: pack size of Dried Neuro, e.g. 100 g]]",
+      "price": "[[PLACEHOLDER: price of Dried Neuro, e.g. Rs 200]]",
+      "images": [
+        { "id": "dried-neuro", "alt": { "en": "Dried neuro (fiddlehead fern) in a bag", "ne": "झोलामा राखिएको सुकाइएको निउरो" } },
+        { "id": "neuro-fresh", "alt": { "en": "Fresh neuro shoots on a bamboo tray before drying", "ne": "सुकाउनु अघि बाँसको डालोमा राखिएको ताजा निउरो" } }
+      ]
+    },
+    {
+      "id": "potato-chips",
+      "enabled": true,
+      "featured": true,
+      "category": "snacks",
+      "name": { "en": "Dry Fry Potato Chips", "ne": "ड्राई फ्राई आलु चिप्स" },
+      "description": {
+        "en": "Thin potato chips with a light sprinkle of chilli flakes.",
+        "ne": "खुर्सानीको हल्का मसला छरिएको पातलो आलुको चिप्स।"
+      },
+      "packSize": "[[PLACEHOLDER: pack size of Potato Chips, e.g. 50 g]]",
+      "price": "[[PLACEHOLDER: price of Potato Chips, e.g. Rs 50]]",
+      "images": [
+        { "id": "potato-chips-plate", "alt": { "en": "A plate of thin potato chips with chilli flakes", "ne": "खुर्सानीको धुलो छरिएको पातलो आलु चिप्सको थाल" } },
+        { "id": "potato-chips-plate-tall", "alt": { "en": "Potato chips on a patterned plate, seen from above", "ne": "माथिबाट देखिएको बुट्टे थालमा आलुको चिप्स" } }
+      ]
+    },
+
+    {
+      "_NOTE": "NOT SHOWN YET (enabled:false). These three appear only as small pictures on the company poster, with no clean photo of their own. Add a good photo + real name/size/price, then set enabled to true.",
+      "id": "gundruk",
+      "enabled": false,
+      "category": "dried",
+      "name": { "en": "Gundruk", "ne": "गुन्द्रुक" },
+      "description": { "en": "[[PLACEHOLDER: describe Gundruk]]", "ne": "[[PLACEHOLDER: गुन्द्रुकको विवरण]]" },
+      "packSize": "[[PLACEHOLDER: pack size]]",
+      "price": "[[PLACEHOLDER: price]]",
+      "images": []
+    },
+    {
+      "id": "noodles",
+      "enabled": false,
+      "category": "snacks",
+      "name": { "en": "Noodles", "ne": "चाउचाउ / नुडल्स" },
+      "description": { "en": "[[PLACEHOLDER: describe the noodles]]", "ne": "[[PLACEHOLDER: नुडल्सको विवरण]]" },
+      "packSize": "[[PLACEHOLDER: pack size]]",
+      "price": "[[PLACEHOLDER: price]]",
+      "images": []
+    },
+    {
+      "id": "red-lentils",
+      "enabled": false,
+      "category": "dried",
+      "name": { "en": "Red Lentils", "ne": "रातो मसुरो दाल" },
+      "description": { "en": "[[PLACEHOLDER: describe the lentils]]", "ne": "[[PLACEHOLDER: दालको विवरण]]" },
+      "packSize": "[[PLACEHOLDER: pack size]]",
+      "price": "[[PLACEHOLDER: price]]",
+      "images": []
+    }
+  ],
+
+  "galleryPage": {
+    "title": { "en": "Gallery", "ne": "ग्यालरी" },
+    "intro": {
+      "en": "A look at our products and how they are made and packed.",
+      "ne": "हाम्रा उत्पादन र तिनको तयारी तथा प्याकिङको झलक।"
+    }
+  },
+
+  "gallery": [
+    { "id": "protein-laddu-seeds", "enabled": true, "caption": { "en": "Protein laddu", "ne": "प्रोटिन लड्डु" }, "alt": { "en": "Close-up of protein laddu with seeds and nuts on a steel plate", "ne": "स्टिलको थालमा बीउ र सुकेमेवा भएको प्रोटिन लड्डुको नजिकबाट खिचेको फोटो" } },
+    { "id": "neuro-fresh", "enabled": true, "caption": { "en": "Neuro, before drying", "ne": "सुकाउनु अघिको निउरो" }, "alt": { "en": "Fresh neuro shoots on a bamboo tray", "ne": "बाँसको डालोमा राखिएको ताजा निउरो" } },
+    { "id": "packed-pouches", "enabled": true, "caption": { "en": "Packed and labelled", "ne": "प्याक गरी लेबल लगाइएको" }, "alt": { "en": "Rows of sealed pouches of laddu with the Taste Of Nepal label", "ne": "टेस्ट अफ नेपालको लेबल लगाइएका लड्डुका सिल गरिएका प्याक" } },
+    { "id": "protein-laddu-trays", "enabled": true, "caption": { "en": "Laddu rolled and set out on trays", "ne": "थालमा सजाइएका बनाइसकेका लड्डु" }, "alt": { "en": "Four steel plates of rolled protein laddu", "ne": "चारवटा स्टिलको थालमा राखिएका प्रोटिन लड्डु" } },
+    { "id": "laddu-ingredients", "enabled": true, "caption": { "en": "Nuts, dry fruits and grains for laddu", "ne": "लड्डुका लागि सुकेमेवा र अन्न" }, "alt": { "en": "Plates of nuts, dry fruits and grains laid out for making laddu", "ne": "लड्डु बनाउन राखिएका सुकेमेवा र अन्नका थाल" } },
+    { "id": "dried-neuro", "enabled": true, "caption": { "en": "Dried neuro", "ne": "सुकाइएको निउरो" }, "alt": { "en": "Dried neuro (fiddlehead fern) in a bag", "ne": "झोलामा राखिएको सुकाइएको निउरो" } },
+    { "id": "potato-chips-plate", "enabled": true, "caption": { "en": "Dry fry potato chips", "ne": "ड्राई फ्राई आलु चिप्स" }, "alt": { "en": "A plate of thin potato chips with chilli flakes", "ne": "खुर्सानीको धुलो छरिएको पातलो आलु चिप्सको थाल" } },
+    { "id": "potato-chips-plate-tall", "enabled": true, "caption": { "en": "Chips, freshly made", "ne": "भर्खरै बनेका चिप्स" }, "alt": { "en": "Potato chips on a patterned plate, seen from above", "ne": "माथिबाट देखिएको बुट्टे थालमा आलुको चिप्स" } },
+
+    { "_NOTE": "BELOW: optional photos, switched OFF on purpose. Read IMAGE-PLAN.md before turning any of them on (people's faces, other brands, mixed-language text).", "id": "making-laddu-table", "enabled": false, "caption": { "en": "Making laddu", "ne": "लड्डु बनाउँदै" }, "alt": { "en": "A team member at a table with trays of laddu and a bowl of flour", "ne": "लड्डुका थाल र पिठोको भाँडासहित टेबलमा बसेकी टोलीकी सदस्य" } },
+    { "id": "team-setup-day", "enabled": false, "caption": { "en": "Machines and packing equipment arrive", "ne": "मेसिन र प्याकिङका उपकरण आइपुग्दा" }, "alt": { "en": "Team members with sealing and cutting machines and the company banner", "ne": "सिलिङ र काट्ने मेसिन तथा कम्पनीको ब्यानरसहित टोलीका सदस्य" } },
+    { "id": "local-ingredients-gourd", "enabled": false, "caption": { "en": "Local ingredients", "ne": "स्थानीय सामग्री" }, "alt": { "en": "Three white ash gourds stacked on a table", "ne": "टेबलमा थुपारिएका तीनवटा कुभिण्डो" } }
+  ],
+
+  "wholesale": {
+    "title": { "en": "Become a dealer or wholesale partner", "ne": "डिलर वा थोक साझेदार बन्नुहोस्" },
+    "intro": {
+      "en": "Shops, supermarkets, hotels and distributors are welcome to work with us.",
+      "ne": "पसल, सुपरमार्केट, होटल र वितरकलाई हामीसँग काम गर्न स्वागत छ।"
+    },
+    "why": {
+      "title": { "en": "Why partner with us", "ne": "किन हामीसँग साझेदारी?" },
+      "items": [
+        { "icon": "tag", "title": { "en": "Our own label", "ne": "आफ्नै लेबल" }, "text": { "en": "Our products come in packs and jars carrying the Taste Of Nepal label.", "ne": "हाम्रा उत्पादन टेस्ट अफ नेपालको लेबल भएका प्याक र जारमा आउँछन्।" } },
+        { "icon": "pin", "title": { "en": "Based in Pokhara", "ne": "पोखरामा आधारित" }, "text": { "en": "Talk directly with the company in Pokhara, Kaski.", "ne": "पोखरा, कास्कीको कम्पनीसँग सिधै कुरा गर्नुहोस्।" } },
+        { "icon": "leaf", "title": { "en": "Simple Nepali foods", "ne": "सरल नेपाली खाना" }, "text": { "en": "Laddu, dried neuro and potato chips - easy to keep on a shelf.", "ne": "लड्डु, सुकाइएको निउरो र आलुको चिप्स - पसलमा राख्न सजिलो।" } },
+        { "icon": "users", "title": { "en": "Tell us what you need", "ne": "तपाईंलाई के चाहिन्छ भन्नुहोस्" }, "text": { "en": "Tell us what your customers ask for. We are happy to talk about it.", "ne": "तपाईंका ग्राहकले के खोज्छन् हामीलाई भन्नुहोस्। त्यसबारे कुरा गर्न हामी तयार छौं।" } }
+      ]
+    },
+    "steps": {
+      "title": { "en": "How to become a dealer", "ne": "डिलर बन्ने तरिका" },
+      "items": [
+        { "title": { "en": "Message or call us", "ne": "सन्देश वा फोन गर्नुहोस्" }, "text": { "en": "Reach us on WhatsApp, phone or email.", "ne": "व्हाट्सएप, फोन वा इमेलबाट सम्पर्क गर्नुहोस्।" } },
+        { "title": { "en": "Share your details", "ne": "आफ्नो विवरण पठाउनुहोस्" }, "text": { "en": "Tell us about your shop or business (see the list below).", "ne": "आफ्नो पसल वा व्यवसायबारे बताउनुहोस् (तल सूची छ)।" } },
+        { "title": { "en": "We talk about products and prices", "ne": "उत्पादन र मूल्यबारे कुरा" }, "text": { "en": "We discuss which products suit you, the quantity and the price.", "ne": "तपाईंलाई कुन उत्पादन मिल्छ, कति परिमाण र कति मूल्य - हामी छलफल गर्छौं।" } },
+        { "title": { "en": "Start supply", "ne": "आपूर्ति सुरु" }, "text": { "en": "Once we agree, we arrange the supply.", "ne": "सहमति भएपछि हामी आपूर्तिको व्यवस्था मिलाउँछौं।" } }
+      ]
+    },
+    "send": {
+      "title": { "en": "What to send us", "ne": "हामीलाई के पठाउने" },
+      "items": [
+        { "en": "Your name and phone number", "ne": "तपाईंको नाम र फोन नम्बर" },
+        { "en": "Shop or business name", "ne": "पसल वा व्यवसायको नाम" },
+        { "en": "Location (town, district)", "ne": "ठाउँ (शहर, जिल्ला)" },
+        { "en": "Type of business (shop, supermarket, hotel, distributor ...)", "ne": "व्यवसायको किसिम (पसल, सुपरमार्केट, होटल, वितरक आदि)" },
+        { "en": "Products you are interested in", "ne": "तपाईंलाई रुचि भएका उत्पादन" },
+        { "en": "Approximate quantity per month", "ne": "महिनामा अनुमानित परिमाण" }
+      ]
+    },
+    "terms": {
+      "title": { "en": "Minimum order and delivery", "ne": "न्यूनतम अर्डर र डेलिभरी" },
+      "text": {
+        "en": "[[PLACEHOLDER: minimum order, delivery areas, payment terms - only if the owner wants them shown. If not, set both en and ne to an empty string \"\".]]",
+        "ne": "[[PLACEHOLDER: न्यूनतम अर्डर, डेलिभरी क्षेत्र, भुक्तानी सर्त - मालिकले देखाउन चाहेमा मात्र। नचाहेमा en र ne दुवैलाई खाली \"\" राख्नुहोस्।]]"
+      }
+    },
+    "image": {
+      "id": "packed-pouches",
+      "alt": { "en": "Sealed pouches of laddu with the Taste Of Nepal label, ready for shops", "ne": "टेस्ट अफ नेपालको लेबल लगाइएका सिल गरिएका लड्डुका प्याक" }
+    },
+    "actionsTitle": { "en": "Get in touch", "ne": "सम्पर्क गर्नुहोस्" }
+  },
+
+  "contactPage": {
+    "title": { "en": "Contact us", "ne": "हामीलाई सम्पर्क गर्नुहोस्" },
+    "intro": {
+      "en": "We would love to hear from you - about a product, an order or becoming a dealer.",
+      "ne": "उत्पादन, अर्डर वा डिलर बन्ने बारेमा - तपाईंको कुरा सुन्न पाउँदा हामी खुसी हुन्छौं।"
+    }
+  },
+
+  "notFound": {}
+}
