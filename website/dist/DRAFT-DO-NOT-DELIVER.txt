@@ -1,12 +1,10 @@
 DRAFT BUILD - DO NOT DELIVER
 
-24 placeholder(s) in site.config.json are still unfilled.
+22 placeholder(s) in site.config.json are still unfilled.
 Fill them (see PLACEHOLDERS.md), run  node build.js  again and this file disappears.
 
 - site.url: final website address, e.g. https://www.yourdomain.com  (no slash at the end). The domain is not final yet - ask the founder.
 - contact.phone: main phone number for calls, e.g. 9800000000 or 061-000000
-- contact.whatsapp: WhatsApp number with country code, digits only, e.g. 9779800000000
-- contact.email: business email address
 - contact.address.street.en: tole / street / landmark of the shop or office, in English
 - contact.address.street.ne: दुकान वा कार्यालयको टोल / बाटो / चिनारी स्थान, नेपालीमा
 - contact.hours.en: opening hours, e.g. Sun-Fri 9:00 am - 6:00 pm

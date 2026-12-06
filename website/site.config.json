@@ -54,8 +54,8 @@
 
   "contact": {
     "phone": "[[PLACEHOLDER: main phone number for calls, e.g. 9800000000 or 061-000000]]",
-    "whatsapp": "[[PLACEHOLDER: WhatsApp number with country code, digits only, e.g. 9779800000000]]",
-    "email": "[[PLACEHOLDER: business email address]]",
+    "whatsapp": "9779712035111",
+    "email": "tasteofnepal22@gmail.com",
     "_phone_note": "Do not guess numbers. A number printed on a product label in a photo is only a candidate - ask the owner first (see PLACEHOLDERS.md).",
 
     "address": {
